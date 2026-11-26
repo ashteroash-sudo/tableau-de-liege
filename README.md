@@ -2,6 +2,8 @@
 
 Outil web fait maison pour MJ de Vampire : la Mascarade V5. Site statique : importer le dépôt sur Vercel (ou tout hébergement statique), sans réglage.
 
+**Démo :** bouton « Visiter en invité » sur l'écran de connexion, ou lien direct en ajoutant `?demo` à l'adresse. Données fictives en mémoire, aucun accès à la base : rien n'est enregistré, tout repart à zéro en quittant.
+
 ---
 
 ## Licence et mentions
